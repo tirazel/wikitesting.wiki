@@ -4,6 +4,7 @@
 * B
   * [B1](B1)
   * [B2](B2)
+  * [C](C)
 * [Home](Home)
 * [dash-test](dash-test)
 * [space test](space test)
