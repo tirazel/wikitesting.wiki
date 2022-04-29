@@ -1,6 +1,6 @@
-* **01-Tools**
-* **02-Pantheon**
-* **03-Coding Standards**
+* **Tools**
+* **Pantheon**
+* **Coding Standards**
   * **Python**
     * [Python Overview](Coding_Standards-Python-Overview)
   * **PHP**
