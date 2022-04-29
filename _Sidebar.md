@@ -1,16 +1,7 @@
-* [A1](A1)
-* [A2](A2)
-* [A3](A3)
-* B
-  * [B1](B1)
-  * [B2](B2)
-  * [C](C)
-  * [D](D)
-* E
-  * [E1](E1)
-  * [E2](E2)
-  * [F](F)
-  * [G](G)
-* [Home](Home)
-* [dash-test](dash-test)
-* [underscore_test](underscore_test)
+* *Coding Standards*
+  * *Python*
+    * [Python Overview](Coding_Standards-Python-Overview.md)
+  * *PHP*
+  * [Javascript](docs/Coding_Standards/Javascript/index.md)
+* *Pantheon*
+* *Tools*
