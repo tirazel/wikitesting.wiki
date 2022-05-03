@@ -6,5 +6,7 @@
   * [Javascript](Coding_Standards-Javascript-index)
     * [doc-b](Coding_Standards-Javascript-doc-b)
     * [A first document](Coding_Standards-Javascript-doc-a)
+  * **PHP**
+    * [stuff](Coding_Standards-PHP-stuff)
 * **Pantheon**
   * [Test file!](Pantheon-testfile)
