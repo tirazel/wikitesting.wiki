@@ -1,5 +1,5 @@
 * **Coding Standards**
-  * [Z](Coding_Standards-Zoding)
+  * [Z](Coding_Standards-zoding)
   * [Coding!](Coding_Standards-coding)
   * **Python**
     * [Python Overview](Coding_Standards-Python-Overview)
