@@ -1,6 +1,6 @@
 * **Coding Standards**
-  * [Zx](Coding_Standards-zoding)
   * [Coding!](Coding_Standards-coding)
+  * [Zx](Coding_Standards-zoding)
   * **Python**
     * [Python Overview](Coding_Standards-Python-Overview)
   * [Javascript](Coding_Standards-Javascript-index)
